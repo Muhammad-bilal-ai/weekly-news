@@ -280,13 +280,19 @@ img {
 }
 
 .feature-grid {
-  display: grid;
-  grid-template-columns: 1.6fr 1fr;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
   gap: 1.6rem;
   margin-top: 2rem;
 }
 
 .feature-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1 1 320px;
+  min-width: 0;
   border-radius: 28px;
   overflow: hidden;
   background: #090c1d;
@@ -294,17 +300,20 @@ img {
 }
 
 .large-card {
-  grid-column: span 2;
+  flex: 2 1 680px;
 }
 
 .feature-card img {
   width: 100%;
-  min-height: 240px;
+  height: 280px;
   object-fit: cover;
 }
 
 .feature-copy {
   padding: 1.4rem 1.6rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .feature-copy span {
@@ -331,9 +340,9 @@ img {
   .feature-grid {
     grid-template-columns: 1fr;
   }
-  .large-card {
+  /* .large-card {
     grid-column: auto;
-  }
+  } */
 }
 
 @media (max-width: 720px) {
