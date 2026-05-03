@@ -1,65 +1,128 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <title>Weekly-news</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weekly News</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Navbar -->
-    <div class="navbar">
-      <div>
-        <img class="logo" src="logo.png" alt="logo" />
-      </div>
-
-      <div class="navLinks">
-        <a href="#">Home</a>
-        <a href="#">New</a>
-        <a href="#">Popular</a>
-        <a href="#">Trending</a>
-        <a href="#">Categories</a>
-      </div>
-    </div>
-
-    <!-- Main -->
-    <div class="main">
-      <div class="main-intro">
-        <div class="main-intro-upper">
-          <img src="weeklynews.jpg" alt="bg-img" />
+    <div class="page-shell">
+      <header class="navbar">
+        <div class="brand">
+          <img class="logo" src="logo.png" alt="Weekly News logo" />
+          <span>Weekly News</span>
         </div>
-        <div class="main-intro-lower">
-          <div class="intro-heading">
-            <h1>The Bright Future of AI</h1>
+
+        <nav class="navLinks">
+          <a href="#">Home</a>
+          <a href="#">New</a>
+          <a href="#">Popular</a>
+          <a href="#">Trending</a>
+          <a href="#">Categories</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn-subscribe" href="#">Subscribe</a>
+        </div>
+      </header>
+
+      <main class="page-content">
+        <section class="hero-panel">
+          <div class="hero-image">
+            <img src="weeklynews.jpg" alt="Weekly news hero" />
+            <div class="hero-overlay">
+              <span class="hero-label">Feature Story</span>
+              <h1>
+                The bright future of AI is reshaping news, medicine, and
+                society.
+              </h1>
+              <p>
+                Explore the latest breakthroughs in artificial intelligence,
+                from healthcare innovation to next-generation workplace tools
+                and what they mean for every reader.
+              </p>
+              <div class="hero-meta">
+                <span>By Mila Archer</span>
+                <span>•</span>
+                <span>4 min read</span>
+              </div>
+              <a class="btn-primary" href="#">Read the story</a>
+            </div>
           </div>
-          <div class="intro-p">
+        </section>
+
+        <aside class="sidebar-panel">
+          <div class="top-stories">
+            <div class="section-heading">
+              <span>Top Stories</span>
+              <a href="#">See all</a>
+            </div>
+            <article class="story-card">
+              <h2>Hydrogen vs Electric Cars</h2>
+              <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+            </article>
+            <article class="story-card">
+              <h2>AI in Everyday Life</h2>
+              <p>
+                How artificial intelligence is quietly changing daily routines.
+              </p>
+            </article>
+            <article class="story-card">
+              <h2>Remote Work Future</h2>
+              <p>Will working from home remain the new normal worldwide?</p>
+            </article>
+          </div>
+
+          <div class="newsletter-card">
+            <span class="newsletter-label">Stay Informed</span>
+            <h2>Daily briefing delivered to your inbox</h2>
             <p>
-              The future of AI will shape daily life by improving healthcare,
-              education, and work, while raising important questions about
-              ethics, privacy, and jobs, requiring humans to guide it
-              responsibly wisely.
+              Sign up for curated news highlights and expert takes each morning.
             </p>
-            <button>Read More</button>
+            <form class="newsletter-form">
+              <input
+                type="email"
+                placeholder="Enter your email"
+                aria-label="Email"
+              />
+              <button type="submit">Join</button>
+            </form>
           </div>
-        </div>
-      </div>
-      <!-- News -->
-      <div class="main-news">
-        <h1 class="heading">New</h1>
-        <div class="blog">
-          <h2>Hydrogen vs Electric Cars</h2>
-          <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
-        </div>
+        </aside>
 
-        <div class="blog">
-          <h2>AI in Everyday Life</h2>
-          <p>How artificial intelligence is quietly changing daily routines</p>
-        </div>
+        <section class="feature-grid">
+          <article class="feature-card large-card">
+            <img src="retrocomp.jpg" alt="Retro computer" />
+            <div class="feature-copy">
+              <span>01</span>
+              <h2>Reviving retro PCs with modern upgrades</h2>
+              <p>
+                How vintage hardware is finding new life in today’s creative
+                economy.
+              </p>
+            </div>
+          </article>
 
-        <div class="blog">
-          <h2>Remote Work Future</h2>
-          <p>Will working from home remain the new normal worldwide?</p>
-        </div>
-      </div>
+          <article class="feature-card">
+            <img src="laptopimg.jpg" alt="Laptop" />
+            <div class="feature-copy">
+              <span>02</span>
+              <h2>Top 10 laptops of 2026</h2>
+              <p>Our best picks for every budget, workflow, and lifestyle.</p>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <img src="gamingcont.jpg" alt="Gaming controller" />
+            <div class="feature-copy">
+              <span>03</span>
+              <h2>Next-gen gaming systems</h2>
+              <p>What happens when classic consoles meet modern performance.</p>
+            </div>
+          </article>
+        </section>
+      </main>
     </div>
-    <!-- Features -->
   </body>
 </html>
